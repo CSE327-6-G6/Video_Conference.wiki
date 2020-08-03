@@ -45,6 +45,17 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 ## Requirements
 
 ### 3.1 Functional Requirements
+* Users: 
+* Rooms:
+* Video Call:
+* Audio Call:
+* Messaging:
+* File Sharing:
+* Contacts:
+* Scheduling:
 ### 3.2 Non Functional Requiremnts
+* Security:
+* Age-Restrictions:
+* Low Latency:
 
       
