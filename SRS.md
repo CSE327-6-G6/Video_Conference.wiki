@@ -45,17 +45,17 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 ## Requirements
 
 ### 3.1 Functional Requirements
-* **Users**: 
-* **Rooms**:
-* **Video Call**:
-* **Audio Call**:
-* **Messaging**:
-* **File Sharing**:
-* **Contacts**:
-* **Scheduling**:
-### 3.2 Non Functional Requiremnts
-* **Security**:
-* **Age-Restrictions**:
-* **Low Latency**:
+* **Users**: Users are the main focus on this platform. User invites, permissions and status will vary significantly while using this application. This needs to be designed as intuitively as possible.
+* **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for a an attendee number form 2-50(approx) for free and will scale with paid options.
+* **Video Call**: Users will be able to initiate video calls.
+* **Audio Call**: Users will be able to initiate audio calls.
+* **Messaging**: Users will be able to send and receive test massages
+* **File Sharing**: Users will be able to share files with each other and in groups.
+* **Contacts**: Users will be able to invite, add, edit, delete and search in contacts.
+* **Scheduling**: Users will be able to create schedules for conferences.
+### 3.2 Non Functional Requirements
+* **Security**: Conferences should be exposed publicly and uninvited members should not be able to join.
+* **Age-Restrictions**: As this platform is aimed toward students, a subsystem for obscene distinctions needed to be builtin. Such a system will analyze all public conferences and chats (aimed at class conferences).
+* **Low Latency**: As it is a virtual presence platform, we must ensure low latency as possible keeps the quality intact.
 
       
