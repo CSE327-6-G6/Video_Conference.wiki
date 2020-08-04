@@ -199,10 +199,10 @@ Confirmation/Acceptance:
 >* Users can create group from selected contacts.
  
 * **Scheduling**: Users will be able to create schedules for conferences.
->**As a ** User 
-**I want to** schedule a meeting.
-**So that, I can** remind, call, share files at a specific time.
-**Confirmation/Acceptance**:
+>**As a** User   
+**I want to** schedule a meeting.  
+**So that, I can** remind, call, share files at a specific time.  
+**Confirmation/Acceptance**:  
 >* Users can set a meeting date and time.
 >* Users can invite people to the meeting.
 >* User will be reminded of the meeting time.
