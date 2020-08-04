@@ -14,8 +14,24 @@ This document is intended for:
 * QA
 
 ### 1.3 Intended Use
+* **Project Manager**: This document will help the project managers to structure and
+organize his/her team. So that the project can be completed on time and also meets
+all the requirements.
+* **Developer**s: This document will help the developers to focus on the portion of the
+work according to priority. Developers can use the document as a reference to do the
+work perfectly. This enhances the productivity of the developers.
+* **QA**: This document will help the testing team to test the product efficiently and
+perfectly. Finding bugs will be much easier using this document as a reference.
 
 ### 1.4 Product Scope
+We are building this application to help people communicate among themselves. Users can
+make a voice call, video calls, messaging, etc through our application.
+* Using this application users can enhance their productivity by saving time.
+* Reduces travel expenses.
+* Helps people to collaborate among themselves easily and quickly.
+* To ensure seamless workflow during this pandemic video conferencing is a must-have tool.
+* Perfect fit for educational institute, small businesses like startups.
+* Communication is just a fingertip away
 
 # Chapter 2
 
