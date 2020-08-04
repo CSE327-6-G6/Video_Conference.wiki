@@ -73,6 +73,16 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 * **Users**: Users are the main focus on this platform. User invites, permissions and status will vary significantly while using this application. This needs to be designed as intuitively as possible.
 * **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for a an attendee number form 2-50(approx) for free and will scale with paid options.
 * **Video Call**: Users will be able to initiate video calls.
+**As a** User
+**I want to** initiate a video conference, 
+**So that**, I can conduct Classes/Meetings Online
+Confirmation/Acceptance:
+● Users can leave the video call.
+● Users can mute/unmute their microphones.
+● Users can activate/deactivate the webcam
+● Users can share files.
+● Users can give presentations.
+● Users can chat.
 * **Audio Call**: Users will be able to initiate audio calls.
 * **Messaging**: Users will be able to send and receive test massages
 * **File Sharing**: Users will be able to share files with each other and in groups.
