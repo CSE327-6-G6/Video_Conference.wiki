@@ -42,7 +42,7 @@ This product will be used by mainly small businesses and Education institutions.
 
 * **Admin**: This class of user is the one who is responsible to manage this product for their institution. They are the ones who will set the rules and restrictions.
 
-* **Host**: This class of users will conduct the actions in a conference. They will have certain controls that will be authorized by the admins.
+* **Host**: This class of users will conduct the actions at a conference. They will have certain controls that will be authorized by the admins.
 
 * **General User**: This class of users will be able to join the host and lack restrictive controls over the conference. 
 
@@ -93,7 +93,7 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 >**As a** User  
 **I want to** initiate a video conference,   
 **So that**, I can conduct Classes/Meetings Online  
-Confirmation/Acceptance:  
+**Confirmation/Acceptance**:  
 >* Users can leave the video call.
 >* Users can mute/unmute their microphones.
 >* Users can activate/deactivate the webcam
@@ -104,8 +104,8 @@ Confirmation/Acceptance:
 * **Audio Call**: Users will be able to initiate audio calls.
 >**As a** User  
 **I want to** initiate an audio conference for education/business purposes.  
-So that, I can estlablish strong communication with my team/students be it one-on-one or in groups.  
->Confirmation/Acceptance:
+**So, I can** establish strong communication with my team/students be it one-on-one or in groups.  
+**Confirmation/Acceptance**:
 >* Users can cut the audio call.
 >* Can start an audio call.
 >* Users can give presentations.
@@ -115,8 +115,36 @@ So that, I can estlablish strong communication with my team/students be it one-o
 >* Users can chat.
 >* Users can't mute other's microphones.
 
-* **Messaging**: Users will be able to send and receive test massages
-* **File Sharing**: Users will be able to share files with each other and in groups.
+* **Messaging**: Users will be able to send and receive text messages.  
+>**As a** User  
+**I want to** send a message  
+**So, I can** communicate with people quickly and shortly.  
+>**Confirmation/Acceptance**:  
+>* Users will be able to send and receive text messages.
+>* User has to type a particular message and press send in order to send the
+message.
+>* User will get 640 characters to send in a single message.
+>* If the character limit is being crossed, it’ll just show up as two distinct
+messages.
+>* All the sent and received messages will be stored as a conversation for the
+users.
+>* Users can forward messages to others.
+>* Users can send or receive messages to or from a group of people.
+>* User can react to messages i.e like, love, sad reaction to the messages. 
+
+* **File Sharing**: Users will be able to share files with each other and in groups.  
+>**As a **user  
+**I want to** share files with other people.  
+**So, I can** send documents, photos, etc. to other people.  
+**Confirmation/Acceptance**:  
+>* User can send documents, photos, etc to other people.
+>* Maximum size limit for the file to be shared is 100 MB.
+>* Users can share multiple files on a single message within the size limit.
+>* All the sent and received files will be stored as a conversation for the users.
+>* Users can react to the shared files just like the messages.
+>* User can forward the shared files to others.
+>* Users can share a file or a group of files to a group of people.
+
 * **Contacts**: Users will be able to invite, add, edit, delete and search in contacts.
 * **Scheduling**: Users will be able to create schedules for conferences.
 ### 3.2 Non Functional Requirements
