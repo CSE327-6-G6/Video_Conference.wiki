@@ -14,6 +14,7 @@ This document is intended for:
 * QA
 
 ### 1.3 Intended Use
+
 ### 1.4 Product Scope
 
 # Chapter 2
@@ -32,6 +33,30 @@ This product will be used by mainly small businesses and Education institutions.
 **N.B** General Users can be hosts of their own conference but will lack some of the enterprise-level features.
 
 ### 2.2 User Needs
+The needs of users in this platform vary. We have classified the needs as follows:
+
+**Admin**:
+* able to monitor the host
+* Can put restrictions such as the host can't use the app for personal purposes.
+* Access all files and histories
+* Can restrict any other users, including the host.
+
+**Host**:
+* Initiate a Conference call
+* Can restrict participant
+* Can mute any user
+* Can create a taskbar
+* Access chat history
+* Record sessions
+* Attendees can't record without host's consent
+
+**General User**:
+* Control microphone and video call
+* View other participants
+* Can Ask questions on the chatroom
+* Can download and upload files
+
+**N.B** Host is an extended class of the General User class. All the feature of general user applies to the host. 
 
 ### 2.3 Operating Environment
 The system will be based on a serverless architecture namely GCP. The scalability of such an architecture ensures our system can handle customers and they grow. Moreover, we do not need to maintain computational servers and CND's for low latency service. The cost of maintenance reduces significantly and so does efficiency.
