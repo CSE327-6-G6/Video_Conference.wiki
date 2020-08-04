@@ -125,7 +125,7 @@ This product is based on serverless architecture. Therefore, some of the constra
 * **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for an attendee number form 2-50(approx) for free and will scale with paid options.
 >**As a** User  
 **I want to** initiate conversations with different individuals or groups
-**So that**, I can attend my courses/ collaborate with teams.
+**So that**, I can attend my courses/ collaborate with teams.  
 **Confirmation/Acceptance**:  
 >* Users can create rooms.
 >* Users can be invited to join.
