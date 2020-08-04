@@ -86,8 +86,19 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 ## Requirements
 
 ### 3.1 Functional Requirements
-* **Users**: Users are the main focus on this platform. User invites, permissions and status will vary significantly while using this application. This needs to be designed as intuitively as possible.
-* **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for a an attendee number form 2-50(approx) for free and will scale with paid options.
+* **Profile**: Users are the main focus on this platform. User invites, permissions and status will vary significantly while using this application. This needs to be designed as intuitively as possible.  
+>**As a** User  
+**I want to** have a profile  
+**So, I can** be discovered in the platform  
+**Confirmation/Acceptance**: 
+>* Users can have a profile
+>* Users can invite attendee
+>* Users can create groups
+>* Users can initiate personal conversations.
+>* Users can add, update and delete contacts.
+>* Users will be shown active when online.
+
+* **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for an attendee number form 2-50(approx) for free and will scale with paid options.
 
 * **Video Call**: Users will be able to initiate video calls.  
 >**As a** User  
