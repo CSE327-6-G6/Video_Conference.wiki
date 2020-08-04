@@ -124,7 +124,7 @@ This product is based on serverless architecture. Therefore, some of the constra
 
 * **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for an attendee number form 2-50(approx) for free and will scale with paid options.
 >**As a** User  
-**I want to** initiate conversations with different individuals or groups
+**I want to** initiate conversations with different individuals or groups  
 **So that**, I can attend my courses/ collaborate with teams.  
 **Confirmation/Acceptance**:  
 >* Users can create rooms.
@@ -175,7 +175,7 @@ users.
 >* User can react to messages i.e like, love, sad reaction to the messages. 
 
 * **File Sharing**: Users will be able to share files with each other and in groups.  
->**As a **user  
+>**As a** user  
 **I want to** share files with other people.  
 **So that, I can** send documents, photos, etc. to other people.  
 **Confirmation/Acceptance**:  
@@ -189,8 +189,8 @@ users.
 
 * **Contacts**: Users will be able to invite, add, edit, delete and search in contacts.
 >**As a** User 
-**I want to** have contacts.
-**So that, I can** initiate communication with people easily and quickly.
+**I want to** have contacts.  
+**So that, I can** initiate communication with people easily and quickly.  
 Confirmation/Acceptance:
 >* User will able to save the contact.
 >* User will able to edit the saved contact.
