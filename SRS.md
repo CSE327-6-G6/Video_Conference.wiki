@@ -80,7 +80,33 @@ The system will be based on a serverless architecture namely GCP. The scalabilit
 Moreover, this allows us to heavily invest in designing a cross-platform solution maximizing our reach. Using FLutter as our base framework, we will be able to build native versions for Android, IOS/MAC, WEB, Linux, and Win10 versions. This initiative further opens up the opportunity for platform integration and thus adding convenient features to the platform. 
 
 ### 2.4 Constraints
+This product is based on serverless architecture. Therefore, some of the constraints are:  
+**From a business perspective**  
+* Reduced overall control.
+* Vendor lock-in requires more trust for a third-party provider.
+* Additional exposure to risk requires more trust for a third-party provider.
+* Security risk.
+* Disaster recovery risk
+* Cost is unpredictable because the number of executions is not predefined
+ 
+**From a developer perspective**
+* Immature technology results in component fragmentation, unclear best-practices.
+* Architectural complexity.
+* The discipline required against function sprawl.
+* Testing locally becomes tricky.
+* Significant restrictions on the local state.
+* Execution duration is capped.
+* Lack of operational tools 
+
+**From a user perspective**
+* Unless architected correctly, an app could provide a poor user experience as a result of increased request latency.
+
 ### 2.5 Assumptions
+* User may know English
+* User may have a good quality internet connection.
+* User has a bandwidth which is sufficient for the video quality and a number of users in the conference.
+* User internet latency is less than 100ms
+* User device has screen resolution must be at least 1280 x 720 pixels. For the best video quality, we recommend 1920 x 1080 pixels.
 
 # Chapter 3
 ## Requirements
@@ -89,16 +115,21 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 * **Profile**: Users are the main focus on this platform. User invites, permissions and status will vary significantly while using this application. This needs to be designed as intuitively as possible.  
 >**As a** User  
 **I want to** have a profile  
-**So, I can** be discovered in the platform  
+**So that, I can** be discovered in the platform  
 **Confirmation/Acceptance**: 
 >* Users can have a profile
 >* Users can invite attendee
->* Users can create groups
 >* Users can initiate personal conversations.
->* Users can add, update and delete contacts.
 >* Users will be shown active when online.
 
 * **Rooms**: Rooms will dictate the type of conversations and user statues. Users will be able to create, invite, and join rooms. Rooms for a video conference can be created for an attendee number form 2-50(approx) for free and will scale with paid options.
+>**As a** User  
+**I want to** initiate conversations with different individuals or groups
+**So that**, I can attend my courses/ collaborate with teams.
+**Confirmation/Acceptance**:  
+>* Users can create rooms.
+>* Users can be invited to join.
+>* Users can specify the type of conversation(audio/video/chat).
 
 * **Video Call**: Users will be able to initiate video calls.  
 >**As a** User  
@@ -115,7 +146,7 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 * **Audio Call**: Users will be able to initiate audio calls.
 >**As a** User  
 **I want to** initiate an audio conference for education/business purposes.  
-**So, I can** establish strong communication with my team/students be it one-on-one or in groups.  
+**So that, I can** establish strong communication with my team/students be it individually or in groups.  
 **Confirmation/Acceptance**:
 >* Users can cut the audio call.
 >* Can start an audio call.
@@ -129,7 +160,7 @@ Moreover, this allows us to heavily invest in designing a cross-platform solutio
 * **Messaging**: Users will be able to send and receive text messages.  
 >**As a** User  
 **I want to** send a message  
-**So, I can** communicate with people quickly and shortly.  
+**So that, I can** communicate with people quickly and shortly.  
 >**Confirmation/Acceptance**:  
 >* Users will be able to send and receive text messages.
 >* User has to type a particular message and press send in order to send the
@@ -146,7 +177,7 @@ users.
 * **File Sharing**: Users will be able to share files with each other and in groups.  
 >**As a **user  
 **I want to** share files with other people.  
-**So, I can** send documents, photos, etc. to other people.  
+**So that, I can** send documents, photos, etc. to other people.  
 **Confirmation/Acceptance**:  
 >* User can send documents, photos, etc to other people.
 >* Maximum size limit for the file to be shared is 100 MB.
@@ -157,7 +188,26 @@ users.
 >* Users can share a file or a group of files to a group of people.
 
 * **Contacts**: Users will be able to invite, add, edit, delete and search in contacts.
+>**As a** User 
+**I want to** have contacts.
+**So that, I can** initiate communication with people easily and quickly.
+Confirmation/Acceptance:
+>* User will able to save the contact.
+>* User will able to edit the saved contact.
+>* Users can save photos for individual contact.
+>* User will able to communicate directly from recently contacted people.
+>* Users can create group from selected contacts.
+ 
 * **Scheduling**: Users will be able to create schedules for conferences.
+>**As a ** User 
+**I want to** schedule a meeting.
+**So that, I can** remind, call, share files at a specific time.
+**Confirmation/Acceptance**:
+>* Users can set a meeting date and time.
+>* Users can invite people to the meeting.
+>* User will be reminded of the meeting time.
+>* User can notify if more than one meeting held at the same time.
+
 ### 3.2 Non Functional Requirements
 * **Security**: Conferences should be exposed publicly and uninvited members should not be able to join.
 * **Age-Restrictions**: As this platform is aimed toward students, a subsystem for obscene distinctions needed to be builtin. Such a system will analyze all public conferences and chats (aimed at class conferences).
