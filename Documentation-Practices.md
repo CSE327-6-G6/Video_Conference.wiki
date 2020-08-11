@@ -9,8 +9,11 @@ Dart Documention Generator-> https://github.com/dart-lang/dartdoc#dartdoc
 * Class: **PascalCase**  
 * Files and Folder: **snake_case**  
 
-## Folder Structure: UI and Business logic must be kept in separate files at all times.
+## Folder Structure: 
+UI and Business logic must be kept in separate files at all times.  
 **Demo Structure:**
+
+***
 
 src  
 > utils  
@@ -29,3 +32,9 @@ src
 > > > page_logic.dart  
 
 main.dart
+
+***
+
+
+## Formatting and Indentation: 
+Tabs are to be used for indentation.
