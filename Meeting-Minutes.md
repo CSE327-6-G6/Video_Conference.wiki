@@ -14,3 +14,4 @@
 ### Doubts to clear:  
 1.5 Risk Definitions  
 2.3 Operating Environment  
+
