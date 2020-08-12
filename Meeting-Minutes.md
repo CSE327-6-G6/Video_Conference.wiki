@@ -28,8 +28,8 @@ login/Signup, User lobby, Profile, Contacts view, file sharing
  
 **Jabir Ibne Kamal &  S M Ahsanul Hoq:**  
 Simplified Chat (Firebase and Flutter)  
-Contact Search -> (Firebase Functions)  **Jabir Ibne Kamal **  
-Scheduling Meeting  (Flutter view push to firestore) ** S M Ahsanul Hoq**  
+Contact Search -> (Firebase Functions) [**Jabir Ibne Kamal**]  
+Scheduling Meeting  (Flutter view push to firestore) [**S M Ahsanul Hoq**]    
  
 -> All flutter views designs will be created by **Jarin Sayma**  
 -> All Database Models will be created by **Soumic Shekhar**  
