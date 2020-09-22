@@ -36,7 +36,7 @@ Scheduling Meeting  (Flutter view push to firestore) [**S M Ahsanul Hoq**]
 -> For flutter chat, Go through the given tutorial. Authentication will be skipped in the chat implementation, focus on chat data structure on firestore, actions with firebase and UI implementation for the chatroom. I will urge you guys to finish the entire playlist for learning purposes.  
 
 
-====================================**14th August**=======================================
+===========================**14th August**===========================
 ###  Task Division:
 
 Jabir Ibne Kamal &  S M Ahsanul Hoq were absent  
@@ -51,7 +51,7 @@ UML class diagram
 User Case diagram  
 
 
-====================================**5th September**=======================================
+===========================**5th September**===========================
 ###  Task Division:  
 
 Jabir Ibne Kamal &  S M Ahsanul Hoq were absent  
@@ -65,7 +65,7 @@ revised Mockup design
 start database modelling  
 
 
-====================================**14th September**=======================================
+===========================**14th September**===========================
 ###  Task Reassign:  
 
 **Jabir Ibne Kamal** can't continue as his dad died.  
@@ -81,7 +81,7 @@ Continue implementation of the project
 Login/Sign-up page
 
 
-====================================**21th September**=======================================  
+===========================**21th September**===========================  
 **Jabir Ibne Kamal** can't continue as his dad died.  
 **S M Ahsanul Hoq** is Covid Positive so he might also not be able to continue.(**didn't inform or contact**)  
 
