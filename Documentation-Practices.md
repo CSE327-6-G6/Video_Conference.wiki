@@ -41,3 +41,34 @@ main.dart
 
 ## Formatting and Indentation: 
 Tabs are to be used for indentation.
+
+## If Statement:  
+`if(condition){  `  
+    `statement;  `  
+`}`
+
+## Function:  
+`<returnType> functionName (<type> param){  `  
+    `statement;  `  
+    `return _item;  `  
+`}`    
+
+## Test:  
+`void main(){`  
+   `test('description', () {`  
+      `var _result = _callFunction();`  
+         `expect(*_result.actual, *result.expected)`  
+      `})`  
+   `}`  
+
+
+## Test (Asynchronous Fucntions):  
+`void main(){`  
+
+    `await _callFunction().then((value) => {`  
+        `test('description', () async{`  
+            `expect(*value.actual, *value.expected)`  
+        `})     `  
+    `})`  
+`}`  
+
