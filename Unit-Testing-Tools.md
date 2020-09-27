@@ -14,4 +14,4 @@
 ### HTTP API test: POSTMAN
 All implemented microservices expect a JSON body as POST request. 
 
-**N.B Firestore Functions were tested using flutter uni testing and POSTMAN** 
+**N.B Firestore Functions were tested using flutter unit testing and POSTMAN** 
