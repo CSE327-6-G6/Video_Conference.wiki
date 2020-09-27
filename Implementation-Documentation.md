@@ -45,4 +45,4 @@ Team Members:
 
 
 ## Major Caveat during project development:
-'flutter upgrade' and 'firebase function deploy' CLI functions are prone to DNS blocking. According to our findings, these functions get blocked form running alongside Reddit. And the only way to work afterward is to use a VPN. To avoid miss interpretation, their CLI functions were run in both windows and Linux by me and 2 other friends of mine using both broadband and 4G.  
+'flutter upgrade' and 'firebase function deploy' CLI functions are prone to DNS blocking. According to our findings, these functions get blocked form running alongside Reddit. And the only way to work afterward is to use a VPN. To avoid miss interpretation, their CLI functions were run in both Windows and Linux by me and 2 other friends of mine using both broadband and 4G. A considerable amount of time was spent diagnosing the problem. 
