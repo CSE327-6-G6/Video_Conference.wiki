@@ -8,6 +8,12 @@ Team Members:
 `Jabir Ibne Kamal   - 1320177042  (inactive)  `  
 `S. M. Ahsanul Hoq  - 1813176042  (inactive)  `  
 
+
+
+![image_final](https://user-images.githubusercontent.com/47942049/94367852-e5afd400-0102-11eb-922d-628f5a735c43.png)
+
+
+
 ## Implemented Features:  
 {including registration and log in [UI by Jarin Sayma, Logic by Soumic SHekhar]}  
 
