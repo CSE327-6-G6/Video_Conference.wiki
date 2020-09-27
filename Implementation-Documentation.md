@@ -41,6 +41,7 @@ Team Members:
 2. Firestore Data Management  
 3. HTTP Request //this test is used heavily to validate microservices functions in conjunction with POSTMAN  
 4. Widget test  
+5. Add multiple users // this test adds multiple users to the database and adds each other to each other contacts
 
 ## To be Implemented features:
 1. Profile
